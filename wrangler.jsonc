@@ -1,9 +1,21 @@
 {
-  "name": "flat-lake-6b1a",
-  "main": "src/worker.js",
+  "name": "cf_ai_api_docs_generator",
+  "main": "src/index.js",
   "workers_dev": true,
   "preview_urls": false,
   "compatibility_date": "2025-10-31",
+  "ai": {
+    "binding": "AI"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "API_MEMORY",
+      "id": "36e83a3744884ca890342d8ebbb5d8d4"
+    }
+  ],
+  "site": {
+    "bucket": "./public"
+  },
   "observability": {
     "enabled": true,
     "head_sampling_rate": 1,
